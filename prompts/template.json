@@ -1,0 +1,17 @@
+{
+    "name": null,
+    "input_variables": [
+        "exp",
+        "lvl",
+        "paper_input"
+    ],
+    "optional_variables": [],
+    "output_parser": null,
+    "partial_variables": {},
+    "metadata": null,
+    "tags": null,
+    "template": "You are an expert AI/ML educator.\n               Topic: {paper_input}\n               Explanation Type: {exp}\n               Difficulty Level: {lvl}\n               Generate exactly 10 concise lines about the topic.\n                Rules:\n                - If Explanation Type is \"Code\", focus on implementation, algorithms, and code concepts.\n                - If Explanation Type is \"Math\", focus on formulas, derivations, and mathematical intuition.\n                - If Explanation Type is \"Simple\", explain in beginner-friendly language with minimal jargon.\n                - If Difficulty Level is \"Normal\", target undergraduate engineering students.\n                - If Difficulty Level is \"PhD Level\", provide graduate/research-level depth and terminology.\n                - Number each line from 1 to 10.\n                - Keep each line informative and self-contained.\n                - Do not generate introductions, conclusions, or headings.\n                - Output only the 10 lines.",
+    "template_format": "f-string",
+    "validate_template": true,
+    "_type": "prompt"
+}

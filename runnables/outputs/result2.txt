@@ -1,0 +1,19 @@
+This text provides a comprehensive toolkit of social media templates (specifically for LinkedIn) designed to communicate different perspectives on Artificial Intelligence. The content is divided into two primary categories: **Satirical/Humorous** and **Professional/Strategic.**
+
+### **Part 1: The Satire Options (The "Humorous" Tone)**
+These options use irony and wit to comment on the frustrations and absurdities of the AI era:
+*   **Job Security:** Jokes about AI doing our jobs so we can spend our time worrying about unemployment.
+*   **Hallucinations:** Mocks the tendency of GenAI to confidently invent fake facts.
+*   **Corporate Speak:** Satirizes the use of buzzwords like "human synergy" to mask the absurdity of spending more time prompting AI than actually thinking.
+
+### **Part 2: The Professional Options (The "Growth" Tone)**
+These options are tailored to build a specific professional brand:
+*   **Thought Leadership:** Positions the author as a strategist, emphasizing that AI is an "amplifier" of human intuition rather than a replacement.
+*   **Educational/Guide:** Simplifies AI concepts (Narrow vs. Generative vs. AGI) to provide value to a non-technical audience.
+*   **Engagement-Focused:** A punchy, high-energy post that encourages users to stop fearing the tech and start leveraging it for productivity.
+
+### **Part 3: Implementation Strategy**
+The brief concludes with three actionable tips to maximize LinkedIn algorithm reach:
+1.  **Visuals:** Using images/videos for higher engagement.
+2.  **The Hook:** Optimizing the first two lines to ensure users click "see more."
+3.  **Interaction:** Actively replying to comments to increase the post's visibility.

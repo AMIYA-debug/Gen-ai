@@ -1,0 +1,10 @@
+{
+    "title":"student",
+    "description":"information about students",
+    "type":"object",
+    "properties":{
+        "name":"string",
+        "roll":"integer"
+    },
+    "required":["name"]
+}

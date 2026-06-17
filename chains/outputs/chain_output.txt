@@ -1,0 +1,80 @@
+# Formula 1 (F1): Introduction and Knowledge Check
+
+## 🏎️ What is Formula 1?
+Formula 1 is the highest class of international racing for **single-seater** formula racing cars. It is governed by the FIA (Fédération Internationale de l'Automobile).
+
+### 🏁 The Basics
+*   **The Goal:** To complete a set number of laps around a circuit faster than anyone else.
+*   **The Season:** A series of races called **Grands Prix (GP)** held on purpose-built tracks or city streets around the world.
+*   **The Points:** Drivers and teams earn points based on where they finish. The person with the most points at the end of the year wins the **World Drivers' Championship**.
+
+### 🚗 The Cars
+*   **Open-Wheel:** The wheels are not covered by bodywork.
+*   **Aerodynamics:** The cars use wings and spoilers to push the car down (downforce), allowing them to take corners at incredibly high speeds.
+*   **Hybrid Engines:** They use highly efficient V6 turbo-hybrid engines.
+
+### ⏱️ Race Weekend Structure
+1.  **Practice:** Drivers test the track and tune the car.
+2.  **Qualifying:** A timed session to see who is fastest. The fastest driver starts at the front of the grid (**Pole Position**).
+3.  **The Race:** The main event where drivers compete for the podium (Top 3).
+
+### 🛠️ Key Terms to Know
+*   **Pit Stop:** A brief stop during the race to change tires or fix damage. This happens in seconds.
+*   **DRS (Drag Reduction System):** An adjustable wing that opens to reduce wind resistance, helping drivers overtake others on straightaways.
+*   **Paddock:** The area behind the pits where teams keep their equipment and hospitality suites.
+*   **The Grid:** The starting formation of the cars.
+
+### 🏆 How You Win
+*   **Drivers' Championship:** Awarded to the individual driver with the most points.
+*   **Constructors' Championship:** Awarded to the team (e.g., Ferrari, Red Bull, Mercedes) whose two drivers combined have the most points.
+
+***
+
+## 📝 F1 Knowledge Quizzes
+*Test your knowledge based on the notes above and your own F1 expertise!*
+
+### Level 1: The Beginner Quiz (For New Fans)
+1. Which country is home to the legendary Monaco Grand Prix?
+2. What color flag is waved to signal the end of a race?
+3. Which driver has won the most World Championships (tied at 7) alongside Michael Schumacher?
+4. What is the name of the fastest lap or the fastest single lap in a session?
+5. Which team uses a bright "Papaya" orange color on their cars?
+
+### Level 2: The Intermediate Quiz (For Regular Viewers)
+1. What does "DRS" stand for, and what is its primary purpose?
+2. Which circuit is known as "The Temple of Speed"?
+3. Who is the only driver to have won the "Triple Crown of Motorsport" (Monaco GP, Indy 500, and 24 Hours of Le Mans)?
+4. Which tire compound is typically the fastest but wears out the quickest: Soft, Medium, or Hard?
+5. In which city is the Singapore Grand Prix held?
+
+### Level 3: The Expert Quiz (For Die-Hard Fans)
+1. Who holds the record for the most Grand Prix wins in a single season?
+2. Which legendary driver was known as "The Rain Master" and won the 1982 Monaco GP in a McLaren?
+3. Before becoming a team, what was the name of the company that produced the engines for the championship-winning McLaren cars of the late 80s?
+4. Which driver holds the record for the most poles positions in F1 history?
+5. What was the name of the first-ever Formula 1 World Championship race held in 1950?
+
+***
+
+## 🏁 Answer Keys
+
+**Beginner:**
+1. Monaco
+2. Checkered Flag
+3. Lewis Hamilton
+4. Qualifying Lap (or Pole Position)
+5. McLaren
+
+**Intermediate:**
+1. Drag Reduction System (To aid overtaking by reducing wind resistance)
+2. Monza (Italy)
+3. Graham Hill
+4. Soft
+5. Singapore
+
+**Expert:**
+1. Max Verstappen (19 wins in 2023)
+2. Ayrton Senna
+3. Honda
+4. Lewis Hamilton
+5. The British Grand Prix (Silverstone)

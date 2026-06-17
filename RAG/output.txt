@@ -1,0 +1,72 @@
+As an expert song analyzer, I will break down these lyrics for you. To understand the phrase **"The dress is karma, perfume, regret,"** we have to look at it as a series of sensory metaphors used to describe a power dynamic between two former lovers.
+
+Here is the detailed analysis:
+
+### 1. The Overall Context: The "Power Flip"
+The lyrics describe a classic "tables have turned" scenario. The narrator was once the one who was hurt or left ("when you were mine"), but now they have returned in a position of power. The other person is now the one chasing, craving attention, and wanting to get back into the narrator's life.
+
+### 2. Breaking down the line: "The dress is karma, perfume, regret"
+The narrator is using their physical appearance (the dress and the scent) as a psychological weapon. They aren't just wearing clothes; they are wearing **symbols**.
+
+*   **"The dress is karma"**: Karma is the idea that what goes around comes around. By saying the dress *is* karma, the narrator is saying: *"My current beauty, my success, and the fact that I look this good while you are desperate for me is your punishment."* The dress is a visual reminder to the ex that they lost something valuable.
+*   **"Perfume"**: Perfume is designed to linger and trigger memories. In this context, the scent is used to lure the ex in, pulling them back into the nostalgia of the relationship. It is the "bait."
+*   **"Regret"**: This is the emotional result. The combination of the visual (the dress) and the smell (the perfume) is designed to make the ex feel a crushing sense of regret for how they handled the relationship in the past.
+
+**Put simply:** The narrator has dressed up specifically to make the other person realize exactly what they threw away.
+
+### 3. The Psychological Game
+The lines that follow explain the "trap":
+*   *"And now I'm all upon you. What you expect?"* $\rightarrow$ The narrator is flirting and being provocative to get the ex's hopes up.
+*   *"But you're not coming home with me tonight."* $\rightarrow$ This is the "punchline." After making the ex crave them, the narrator rejects them. 
+
+### Final Verdict
+When the singer says **"the dress is karma, perfume, regret,"** they mean: 
+
+**"I am using my attractiveness and my presence to make you remember me, make you want me, and then make you suffer by reminding you that you no longer have access to me."**
+
+It is a song about **emotional revenge**. The "dress" isn't just fashion; it is a tool used to deliver a lesson in karma.
+As an expert song analyzer, I will break down these lyrics for you. The phrasing is highly metaphorical, blending sensory imagery (scents and clothing) with emotional conflict.
+
+To answer your specific question: **"The dress is karma, perfume, regret"** is a poetic way of describing a "trap" or a "reminder." 
+
+Here is the detailed breakdown of the meaning:
+
+### 1. The Symbolism of "The Dress is Karma"
+When the singer says the dress is "karma," they are saying that the way they look—their confidence, their beauty, or their success—is the "punishment" for the other person. 
+*   **Meaning:** The ex-partner sees the singer looking amazing in a dress and feels the "karma" of having lost them. The dress serves as a visual reminder of what they threw away.
+
+### 2. The Symbolism of "Perfume"
+Perfume is one of the strongest triggers for memory. 
+*   **Meaning:** The scent is used to trigger "thinking back when you were mine." It is a sensory lure. It draws the other person in, making them nostalgic and hopeful, only for the singer to reject them.
+
+### 3. The Symbolism of "Regret"
+Regret is the emotional outcome. 
+*   **Meaning:** By combining the dress (visual) and the perfume (scent), the singer creates an atmosphere of "regret" for the ex. The singer isn't just wearing clothes; they are wearing a physical manifestation of the other person's mistakes.
+
+---
+
+### Overall Context Analysis: The Power Dynamic
+The song is about a **power shift**. 
+
+*   **The Setup:** The singer is intentionally dressing up and smelling great to attract the ex-partner ("And now I'm all upon you"). They are playing a game of attraction to see if the ex still wants them.
+*   **The Twist:** Once the ex-partner is hooked and seeking attention, the singer shuts them down: *"But you're not coming home with me tonight."*
+*   **The Verdict:** The line *"You just want attention / You don't want my [heart/love]"* reveals that the singer knows the ex isn't sorry for their actions; they are simply attracted to the "image" (the dress and the perfume).
+
+### Summary
+The phrase means: **"I am wearing a look that reminds you of everything you lost. I look like a dream (the dress/perfume), but the feeling you get when you look at me is the reality of your mistakes (karma/regret)."** 
+
+It is a song of **empowerment and revenge.** The singer is using their beauty as a weapon to make the other person feel the pain of loss.
+
+# api_key = os.getenv("MODEL_API_KEY")
+# base_url = "https://openrouter.ai/api/v1"
+
+# embeddings = OpenAIEmbeddings(
+#     model="text-embedding-3-small",
+#     api_key=api_key,
+#     base_url=base_url
+# )
+# model = ChatOpenAI(
+#     model="google/gemma-4-31b-it:free",
+#     api_key=api_key,
+#     base_url=base_url
+# )
