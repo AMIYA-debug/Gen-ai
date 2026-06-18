@@ -1,7 +1,7 @@
-from langchain_ollama import ChatOllama
+from langchain_ollama import ChatOllama , OllamaEmbeddings
 
 model = ChatOllama(
-    model="qwen3.5:9b"
+    model="gemma4:12b"
 )
-result = model.invoke("tell about the major tourist spot based on number of people visit in china in 5 points ")
+result = model.invoke("tell me about 7 wonders of world in 7 points")
 print(result.content)
